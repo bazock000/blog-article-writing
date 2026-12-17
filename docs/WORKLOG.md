@@ -30,3 +30,4 @@
 - 第二稿をGoogleドキュメント「Google他社AIアクセス規制 本文第二稿」に作成し読み戻し確認済み（2026-12-17）。URL: https://docs.google.com/document/d/1L9pMdxYu8DfayVzhvmk8Z2ElXu2214kvBkF9G8cgtcg/edit 。みつさん修正待ち。
 - 第二稿チェック（2026-12-17 12:25）：接続経路の説明は約917字・全体の約31％、権限・承認の章を合わせても約45％で、構成案の約62.5％に届いていなかった。利用場面の具体例が薄く、同じ文が2回重複し、「quota」に言い換えがなかった。チェックメモは ~/workspace/proactivity/20261217-google-ai-access-draft2-check.md。
 - みつさんの判定（2026-12-17 12:28）：「記事は全然ダメ」。この記事は本文完成・画像作成へ進めない。手順書と作業記録を整備するよう指示を受けた。
+- みつさん指示（2026-12-17 12:55）：Geminiで本文を作るのはやめる。構成案と参考文献をtxtに出力し、VMからClaudeで本文を作成し、確認はChatGPTで行う形に作業手順を改訂した。現在の構成案と参考文献のtxtも出力した（drafts/20261217-google-workspace-ai-access-outline-and-references.txt）。
