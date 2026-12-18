@@ -51,3 +51,9 @@
 - ChatGPT確認（論理性・一貫性・可読性・独自性）には、要約ではなく原稿全文を渡す。要約を渡すと比率や重複を検証できない。
 - 本文作成は、構成案と参考文献とりまとめ概要をtxtに出力してClaudeに渡す。Geminiの@ノートブック参照には頼らない。
 - 上記を満たさない原稿を「完成に近い」形で提示しない。満たせない場合は、どこが足りないかを数値付きで報告して指示を仰ぐ。
+
+## 2026-12-18
+- みつさん指示で、Claudeで本文を作成するところから再試行。構成案と参考文献のtxtはClaudeへアップロードできなかったため全文を貼り付けて送信（Googleアカウント araki.sigeru.on.the.road@gmail.com、Freeプラン）。
+- Claude第一稿：合計2,785字、中心部（接続経路＋閲覧範囲と操作）1,658字・59.5％（構成案62.5％との差3ポイント）。drafts/20261218-google-workspace-ai-access-claude-draft1.md
+- ChatGPT確認（原稿全文を渡した）：対象の限定、承認ルール、Scaled枠初回課金、9製品の数え方、専門用語、結論の具体化を指摘。
+- Claude第二稿：合計2,793字、中心部1,617字・57.9％（差4.6ポイント）。drafts/20261218-google-workspace-ai-access-claude-draft2.md、Googleドキュメント https://docs.google.com/document/d/1Q56To66Tf5taKziQ5dOfdwjkgaLOjXkT4o61Cty2eYw/edit 。みつさん修正待ち。
